@@ -4,6 +4,12 @@ Technology leader in Dubai. I write about AI, regulated platforms and how techno
 
 [Website](https://karimmagdy.me) · [LinkedIn](https://www.linkedin.com/in/ikarimmagdy/) · [Substack](https://ikarimmagdy.substack.com) · [Medium](https://medium.com/@ikarimmagdy)
 
+## What I build
+
+- Platforms in regulated industries: payments, banking services and telecom, where security and compliance are part of the design from day one.
+- Hybrid infrastructure across on-premise and public cloud, run like a product.
+- AI-assisted engineering with guardrails: agents that help teams ship, with clear owners, limits and audit trails.
+
 ## Recent writing
 
 - [Kubernetes skills did not die, they got promoted](https://karimmagdy.me/writing/kubernetes-skills-got-promoted/)
